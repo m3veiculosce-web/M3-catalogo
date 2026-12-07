@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiat Argo 1.0 2021/2022 | M3 Veículos</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,700;1,800&display=swap" rel="stylesheet">
+<style>
+/* layout: faixa preta com logo, chips de marcas fixos no topo, grade de cards 2 colunas no celular */
+:root{--bg:#0b0b0b;--panel:#1c1c1c;--line:#2b2b2b;--text:#ffffff;--muted:#b5b5b5;--red:#ff0000;--display:'Montserrat',system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--display);font-weight:500}
+header{padding:22px 16px 18px;border-bottom:3px solid var(--red);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+header img{width:150px;height:auto}
+header h1{margin:0;font-style:italic;font-weight:800;font-size:clamp(22px,6vw,34px);letter-spacing:.01em;text-wrap:balance}
+header p{margin:0;color:var(--muted);font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+nav a{flex:none;color:var(--text);text-decoration:none;background:var(--panel);border-left:3px solid var(--red);padding:8px 12px;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+nav a span{color:var(--muted);font-weight:500;margin-left:4px}
+nav a:focus-visible,.card:focus-visible,.cta:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+main{max-width:1100px;margin:0 auto;padding:8px 16px 40px}
+section{padding-top:28px;scroll-margin-top:56px}
+h2{margin:0 0 14px;font-style:italic;font-weight:800;font-size:22px;text-transform:uppercase;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;border-left:4px solid var(--red);padding-left:10px}
+h2 small{font-style:normal;font-weight:500;font-size:11px;color:var(--muted);text-transform:none}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{display:flex;flex-direction:column;background:var(--panel);color:inherit;text-decoration:none;border-bottom:0}
+.card img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:var(--line)}
+.info{padding:10px 10px 8px;flex:1;background:var(--bg);border-left:3px solid var(--red)}
+.br{margin:0;color:var(--red);font-weight:700;font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+h3{margin:2px 0 6px;font-style:italic;font-weight:800;font-size:14px;line-height:1.2;text-wrap:balance}
+.meta{margin:0 0 2px;color:var(--muted);font-size:11px;line-height:1.4}.meta i{font-style:normal;opacity:.5;padding:0 3px}
+.price{background:var(--red);padding:8px 10px;display:flex;flex-direction:column;gap:1px}
+.price b{font-style:italic;font-weight:800;font-size:19px;font-variant-numeric:tabular-nums}
+.price span{font-size:10px;font-weight:700;opacity:.9}
+footer{border-top:3px solid var(--red);padding:24px 16px 36px;text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center}
+footer p{margin:0;color:var(--muted);font-size:13px}
+.cta{background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-style:italic;padding:14px 26px;font-size:15px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.bar{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px}
+.voltar{display:inline-block;color:#fff;text-decoration:none;font-weight:700;font-size:13px;background:var(--panel);border-left:3px solid var(--red);padding:10px 14px}
+.voltar:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.back{display:inline-block;margin:14px 16px 0;color:var(--muted);font-size:12px;text-decoration:none}
+.top{max-width:1100px;margin:0 auto;padding:6px 16px 0}
+.top .br{margin-top:14px}
+.top h1{margin:2px 0 6px;font-style:italic;font-weight:800;font-size:clamp(22px,5vw,32px);line-height:1.15}
+.top .meta{font-size:13px}
+.top .pr{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:14px 0 4px}
+.top .pr b{font-style:italic;font-weight:800;font-size:28px;font-variant-numeric:tabular-nums}
+.gal{max-width:1100px;margin:0 auto;padding:12px 16px 40px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media(min-width:720px){.gal{grid-template-columns:repeat(3,1fr);gap:12px}}
+.gal button{all:unset;cursor:zoom-in;display:block;background:var(--panel)}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.gal button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:20}
+#lb.on{display:flex}#lb img{max-width:100vw;max-height:92vh;object-fit:contain}
+#lb button{all:unset;cursor:pointer;position:absolute;color:#fff;font-size:34px;padding:14px 18px;font-weight:700}
+#lb .x{top:4px;right:6px}#lb .p{left:2px;top:50%;transform:translateY(-50%)}#lb .n{right:2px;top:50%;transform:translateY(-50%)}
+#lb .dl1{all:unset;cursor:pointer;position:absolute;top:10px;left:12px;background:#ff0000;color:#fff;font-weight:700;font-size:12px;padding:9px 12px}
+.dlb{all:unset;cursor:pointer;background:#1c1c1c;color:#fff;font-weight:800;font-style:italic;padding:14px 20px;font-size:14px;border-left:3px solid #ff0000}
+.dlb[hidden],.dl1[hidden]{display:none}
+#lb .ct{position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#ccc;font-size:12px}
+</style></head><body data-nome="fiat-argo-10-2022">
+<header><img src="../logo.png" alt="M3 Veículos"></header>
+<div class="bar"><a class="voltar" href="../index.html#marca-fiat">← Voltar ao catálogo</a></div>
+<div class="top"><p class="br">Fiat</p><h1>Argo 1.0</h1>
+<p class="meta">2021/2022 <i>|</i> 106.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> RNN0D70</p>
+<div class="pr"><b>R$&nbsp;59.990</b><a class="cta" href="https://wa.me/5585999965284?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20Fiat%20Argo%201.0%202021/2022%20do%20cat%C3%A1logo.">Chamar no WhatsApp</a><a id="dlpdf" class="cta dlb" href="8407538.pdf" download="fiat-argo-10-2022-fotos.pdf" style="text-decoration:none;display:inline-block">Baixar as 17 fotos em PDF</a></div>
+<p class="meta">17 fotos. Toque em uma foto para ampliar. <span id="dlmsg"></span></p></div>
+<div class="gal"><button type="button" data-i="0" aria-label="Ampliar foto 1"><img src="../fotos/8407538/01.jpg" alt="Fiat Argo 1.0 foto 1" loading="lazy" width="450" height="600"></button><button type="button" data-i="1" aria-label="Ampliar foto 2"><img src="../fotos/8407538/02.jpg" alt="Fiat Argo 1.0 foto 2" loading="lazy" width="450" height="600"></button><button type="button" data-i="2" aria-label="Ampliar foto 3"><img src="../fotos/8407538/03.jpg" alt="Fiat Argo 1.0 foto 3" loading="lazy" width="450" height="600"></button><button type="button" data-i="3" aria-label="Ampliar foto 4"><img src="../fotos/8407538/04.jpg" alt="Fiat Argo 1.0 foto 4" loading="lazy" width="450" height="600"></button><button type="button" data-i="4" aria-label="Ampliar foto 5"><img src="../fotos/8407538/05.jpg" alt="Fiat Argo 1.0 foto 5" loading="lazy" width="450" height="600"></button><button type="button" data-i="5" aria-label="Ampliar foto 6"><img src="../fotos/8407538/06.jpg" alt="Fiat Argo 1.0 foto 6" loading="lazy" width="450" height="600"></button><button type="button" data-i="6" aria-label="Ampliar foto 7"><img src="../fotos/8407538/07.jpg" alt="Fiat Argo 1.0 foto 7" loading="lazy" width="450" height="600"></button><button type="button" data-i="7" aria-label="Ampliar foto 8"><img src="../fotos/8407538/08.jpg" alt="Fiat Argo 1.0 foto 8" loading="lazy" width="450" height="600"></button><button type="button" data-i="8" aria-label="Ampliar foto 9"><img src="../fotos/8407538/09.jpg" alt="Fiat Argo 1.0 foto 9" loading="lazy" width="450" height="600"></button><button type="button" data-i="9" aria-label="Ampliar foto 10"><img src="../fotos/8407538/10.jpg" alt="Fiat Argo 1.0 foto 10" loading="lazy" width="450" height="600"></button><button type="button" data-i="10" aria-label="Ampliar foto 11"><img src="../fotos/8407538/11.jpg" alt="Fiat Argo 1.0 foto 11" loading="lazy" width="450" height="600"></button><button type="button" data-i="11" aria-label="Ampliar foto 12"><img src="../fotos/8407538/12.jpg" alt="Fiat Argo 1.0 foto 12" loading="lazy" width="450" height="600"></button><button type="button" data-i="12" aria-label="Ampliar foto 13"><img src="../fotos/8407538/13.jpg" alt="Fiat Argo 1.0 foto 13" loading="lazy" width="450" height="600"></button><button type="button" data-i="13" aria-label="Ampliar foto 14"><img src="../fotos/8407538/14.jpg" alt="Fiat Argo 1.0 foto 14" loading="lazy" width="450" height="600"></button><button type="button" data-i="14" aria-label="Ampliar foto 15"><img src="../fotos/8407538/15.jpg" alt="Fiat Argo 1.0 foto 15" loading="lazy" width="450" height="600"></button><button type="button" data-i="15" aria-label="Ampliar foto 16"><img src="../fotos/8407538/16.jpg" alt="Fiat Argo 1.0 foto 16" loading="lazy" width="450" height="600"></button><button type="button" data-i="16" aria-label="Ampliar foto 17"><img src="../fotos/8407538/17.jpg" alt="Fiat Argo 1.0 foto 17" loading="lazy" width="450" height="600"></button></div>
+<footer><p>Fale com a M3 Veículos, Fortaleza/CE</p><a class="cta" href="https://wa.me/5585999965284?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20Fiat%20Argo%201.0%202021/2022%20do%20cat%C3%A1logo.">Chamar no WhatsApp</a><a class="voltar" href="../index.html#marca-fiat">← Voltar ao catálogo</a></footer>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button class="x" aria-label="Fechar">×</button><button class="p" aria-label="Foto anterior">‹</button><img alt=""><button type="button" id="dl1" class="dl1" hidden style="display:none">Baixar esta foto</button><button class="n" aria-label="Próxima foto">›</button><div class="ct"></div></div>
+<script>
+(function(){var P=[].map.call(document.querySelectorAll('.gal img'),function(x){return x.src}),i=0,lb=document.getElementById('lb'),im=lb.querySelector('img'),ct=lb.querySelector('.ct');
+function show(n){i=(n+P.length)%P.length;im.src=P[i];ct.textContent=(i+1)+' / '+P.length}
+document.querySelectorAll('.gal button').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i);lb.classList.add('on')})});
+lb.querySelector('.x').onclick=function(){lb.classList.remove('on')};
+lb.querySelector('.p').onclick=function(){show(i-1)};lb.querySelector('.n').onclick=function(){show(i+1)};
+lb.addEventListener('click',function(e){if(e.target===lb)lb.classList.remove('on')});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
+})();
+</script><script>
+(function(){
+var btnAll=document.getElementById('dl'),btnOne=document.getElementById('dl1');
+function u8(uri){var b=atob(uri.split(',')[1]),a=new Uint8Array(b.length);for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a}
+function pdf(pages){var enc=new TextEncoder(),chunks=[],pos=0,offs=[];
+function put(x){var u=typeof x==='string'?enc.encode(x):x;chunks.push(u);pos+=u.length}
+function obj(n,body){offs[n]=pos;put(n+' 0 obj\n');put(body);put('\nendobj\n')}
+put('%PDF-1.4\n');
+var n=pages.length,kids=[];
+for(var i=0;i<n;i++)kids.push((3+i*3)+' 0 R');
+obj(1,'<< /Type /Catalog /Pages 2 0 R >>');
+obj(2,'<< /Type /Pages /Count '+n+' /Kids ['+kids.join(' ')+'] >>');
+for(var i=0;i<n;i++){var p=pages[i],pg=3+i*3,ct=pg+1,im=pg+2,W=450,H=Math.round(450*p.h/p.w);
+ obj(pg,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+W+' '+H+'] /Resources << /XObject << /I'+i+' '+im+' 0 R >> >> /Contents '+ct+' 0 R >>');
+ var c='q '+W+' 0 0 '+H+' 0 0 cm /I'+i+' Do Q';
+ obj(ct,'<< /Length '+c.length+' >>\nstream\n'+c+'\nendstream');
+ offs[im]=pos;put(im+' 0 obj\n<< /Type /XObject /Subtype /Image /Width '+p.w+' /Height '+p.h+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+p.d.length+' >>\nstream\n');put(p.d);put('\nendstream\nendobj\n')}
+var total=3+n*3,xr=pos;
+var t='xref\n0 '+total+'\n0000000000 65535 f \n';
+for(var k=1;k<total;k++)t+=('0000000000'+offs[k]).slice(-10)+' 00000 n \n';
+put(t+'trailer\n<< /Size '+total+' /Root 1 0 R >>\nstartxref\n'+xr+'\n%%EOF');
+return new Blob(chunks,{type:'application/pdf'})}
+(async function(){
+var D=null;
+var sv=async function(o){if(D){try{return await D.save(o)}catch(e){if(e&&e.code==='declined')throw e}}
+var u=URL.createObjectURL(o.data),m=document.getElementById('dlmsg');
+if(m){m.textContent='';var a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';a.download=o.filename;a.textContent='Toque aqui para abrir o PDF e salvar';a.style.cssText='color:#fff;font-weight:700;text-decoration:underline';m.appendChild(a)}
+var b=document.createElement('a');b.href=u;b.download=o.filename;b.target='_blank';document.body.appendChild(b);b.click();b.remove();return 'fallback'};
+var base=document.body.getAttribute('data-nome')||'carro';
+function say(t){var m=document.getElementById('dlmsg');if(m)m.textContent=t}
+if(btnAll){btnAll.hidden=false;btnAll.addEventListener('click',async function(){
+ try{say('Montando o PDF...');
+ var imgs=[].slice.call(document.querySelectorAll('.gal img'));
+ var blob=pdf(imgs.map(function(im){return{d:u8(im.src),w:im.naturalWidth||450,h:im.naturalHeight||600}}));
+ var r=await sv({filename:base+'-fotos.pdf',data:blob});if(r!=='fallback')say('Pronto: PDF salvo.')}
+ catch(e){say(e&&e.code==='declined'?'':'Não foi possível salvar agora.')}})}
+if(false){btnOne.addEventListener('click',async function(){
+ try{var im=document.querySelector('#lb img'),n=document.querySelector('#lb .ct').textContent.split(' / ')[0];
+ await sv({filename:base+'-'+String(n).padStart(2,'0')+'.jpg',data:new Blob([u8(im.src)],{type:'image/jpeg'})})}catch(e){}})}
+})();
+})();
+</script></body></html>
