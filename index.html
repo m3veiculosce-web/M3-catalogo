@@ -1,0 +1,206 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo M3 Veículos com fotos</title><script>(function(){var m=/^#carro-(\d+)$/.exec(location.hash);if(m)location.replace('carro/'+m[1]+'.html')})();</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,700;1,800&display=swap" rel="stylesheet">
+<style>
+/* layout: faixa preta com logo, chips de marcas fixos no topo, grade de cards 2 colunas no celular */
+:root{--bg:#0b0b0b;--panel:#1c1c1c;--line:#2b2b2b;--text:#ffffff;--muted:#b5b5b5;--red:#ff0000;--display:'Montserrat',system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--display);font-weight:500}
+header{padding:22px 16px 18px;border-bottom:3px solid var(--red);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+header img{width:150px;height:auto}
+header h1{margin:0;font-style:italic;font-weight:800;font-size:clamp(22px,6vw,34px);letter-spacing:.01em;text-wrap:balance}
+header p{margin:0;color:var(--muted);font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+nav a{flex:none;color:var(--text);text-decoration:none;background:var(--panel);border-left:3px solid var(--red);padding:8px 12px;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+nav a span{color:var(--muted);font-weight:500;margin-left:4px}
+nav a:focus-visible,.card:focus-visible,.cta:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+main{max-width:1100px;margin:0 auto;padding:8px 16px 40px}
+section{padding-top:28px;scroll-margin-top:56px}
+h2{margin:0 0 14px;font-style:italic;font-weight:800;font-size:22px;text-transform:uppercase;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;border-left:4px solid var(--red);padding-left:10px}
+h2 small{font-style:normal;font-weight:500;font-size:11px;color:var(--muted);text-transform:none}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{display:flex;flex-direction:column;background:var(--panel);color:inherit;text-decoration:none;border-bottom:0}
+.card img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:var(--line)}
+.info{padding:10px 10px 8px;flex:1;background:var(--bg);border-left:3px solid var(--red)}
+.br{margin:0;color:var(--red);font-weight:700;font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+h3{margin:2px 0 6px;font-style:italic;font-weight:800;font-size:14px;line-height:1.2;text-wrap:balance}
+.meta{margin:0 0 2px;color:var(--muted);font-size:11px;line-height:1.4}.meta i{font-style:normal;opacity:.5;padding:0 3px}
+.price{background:var(--red);padding:8px 10px;display:flex;flex-direction:column;gap:1px}
+.price b{font-style:italic;font-weight:800;font-size:19px;font-variant-numeric:tabular-nums}
+.price span{font-size:10px;font-weight:700;opacity:.9}
+footer{border-top:3px solid var(--red);padding:24px 16px 36px;text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center}
+footer p{margin:0;color:var(--muted);font-size:13px}
+.cta{background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-style:italic;padding:14px 26px;font-size:15px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><img src="logo.png" alt="M3 Veículos"><h1>Catálogo de veículos</h1><p>54 veículos | 11 marcas | estoque atualizado em 07/12/2026</p><p>Escolha uma marca. Toque no veículo para ver todas as fotos.</p></header>
+<nav aria-label="Marcas"><a href="#marca-byd">BYD <span>2</span></a><a href="#marca-chevrolet">Chevrolet <span>6</span></a><a href="#marca-citroen">Citroën <span>2</span></a><a href="#marca-fiat">Fiat <span>11</span></a><a href="#marca-ford">Ford <span>3</span></a><a href="#marca-honda">Honda <span>4</span></a><a href="#marca-hyundai">Hyundai <span>10</span></a><a href="#marca-jeep">Jeep <span>4</span></a><a href="#marca-peugeot">Peugeot <span>1</span></a><a href="#marca-toyota">Toyota <span>7</span></a><a href="#marca-volkswagen">Volkswagen <span>4</span></a></nav>
+<main><section id="marca-byd"><h2>BYD<small>2 veículos, do menor para o maior valor</small></h2><div class="grid"><a class="card" href="carro/8626380.html" target="_blank" rel="noopener" aria-label="Ver as 15 fotos de BYD Dolphin Mini GS5EV">
+<img src="img/c17.jpg" alt="BYD Dolphin Mini GS5EV 2024/2025" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">BYD</p><h3>Dolphin Mini GS5EV</h3><p class="meta">2024/2025 <i>|</i> 14.000 km</p><p class="meta">Branco <i>|</i> Elétrico <i>|</i> THY4J91</p></div>
+<div class="price"><b>R$&nbsp;114.990</b><span>Ver todas as fotos (15)</span></div></a><a class="card" href="carro/8609406.html" target="_blank" rel="noopener" aria-label="Ver as 13 fotos de BYD Dolphin Mini GS5EV">
+<img src="img/c16.jpg" alt="BYD Dolphin Mini GS5EV 2026/2027" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">BYD</p><h3>Dolphin Mini GS5EV</h3><p class="meta">2026/2027 <i>|</i> Zero km</p><p class="meta">Azul <i>|</i> Elétrico <i>|</i> UJG6F18</p></div>
+<div class="price"><b>R$&nbsp;129.990</b><span>Ver todas as fotos (13)</span></div></a></div></section><section id="marca-chevrolet"><h2>Chevrolet<small>6 veículos, do menor para o maior valor</small></h2><div class="grid"><a class="card" href="carro/8456406.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Chevrolet Onix 1.0MT LT">
+<img src="img/c37.jpg" alt="Chevrolet Onix 1.0MT LT 2016/2017" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Chevrolet</p><h3>Onix 1.0MT LT</h3><p class="meta">2016/2017 <i>|</i> 89.000 km</p><p class="meta">Preto <i>|</i> Flex <i>|</i> PHN2D21</p></div>
+<div class="price"><b>R$&nbsp;51.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8387553.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Chevrolet Onix 1.4MT LTZ">
+<img src="img/c39.jpg" alt="Chevrolet Onix 1.4MT LTZ 2014/2015" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Chevrolet</p><h3>Onix 1.4MT LTZ</h3><p class="meta">2014/2015 <i>|</i> 102.000 km</p><p class="meta">Preto <i>|</i> Flex <i>|</i> PMM8479</p></div>
+<div class="price"><b>R$&nbsp;51.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8307316.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Chevrolet Onix Joy">
+<img src="img/c40.jpg" alt="Chevrolet Onix Joy 2019/2020" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Chevrolet</p><h3>Onix Joy</h3><p class="meta">2019/2020 <i>|</i> 78.000 km</p><p class="meta">Prata <i>|</i> Flex <i>|</i> QUQ6G78</p></div>
+<div class="price"><b>R$&nbsp;53.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8610040.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Chevrolet Onix 1.0 MT HB">
+<img src="img/c63.jpg" alt="Chevrolet Onix 1.0 MT HB 2021/2021" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Chevrolet</p><h3>Onix 1.0 MT HB</h3><p class="meta">2021/2021 <i>|</i> 118.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> RIC4H23</p></div>
+<div class="price"><b>R$&nbsp;56.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8061922.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Chevrolet Prisma 1.4AT LT">
+<img src="img/c46.jpg" alt="Chevrolet Prisma 1.4AT LT 2019/2019" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Chevrolet</p><h3>Prisma 1.4AT LT</h3><p class="meta">2019/2019 <i>|</i> 85.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> CTO1D37</p></div>
+<div class="price"><b>R$&nbsp;62.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8096927.html" target="_blank" rel="noopener" aria-label="Ver as 16 fotos de Chevrolet Onix 10TMT LTZ">
+<img src="img/c38.jpg" alt="Chevrolet Onix 10TMT LTZ 2022/2023" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Chevrolet</p><h3>Onix 10TMT LTZ</h3><p class="meta">2022/2023 <i>|</i> 92.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> SBT8G95</p></div>
+<div class="price"><b>R$&nbsp;69.990</b><span>Ver todas as fotos (16)</span></div></a></div></section><section id="marca-citroen"><h2>Citroën<small>2 veículos, do menor para o maior valor</small></h2><div class="grid"><a class="card" href="carro/7211053.html" target="_blank" rel="noopener" aria-label="Ver as 15 fotos de Citroën C3 90M Tendance">
+<img src="img/c04.jpg" alt="Citroën C3 90M Tendance 2014/2015" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Citroën</p><h3>C3 90M Tendance</h3><p class="meta">2014/2015 <i>|</i> 95.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> OSB5F78</p></div>
+<div class="price"><b>R$&nbsp;37.990</b><span>Ver todas as fotos (15)</span></div></a><a class="card" href="carro/8548989.html" target="_blank" rel="noopener" aria-label="Ver as 15 fotos de Citroën C3 Live PK 1.0">
+<img src="img/c06.jpg" alt="Citroën C3 Live PK 1.0 2024/2025" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Citroën</p><h3>C3 Live PK 1.0</h3><p class="meta">2024/2025 <i>|</i> 49.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> TCH0A22</p></div>
+<div class="price"><b>R$&nbsp;54.990</b><span>Ver todas as fotos (15)</span></div></a></div></section><section id="marca-fiat"><h2>Fiat<small>11 veículos, do menor para o maior valor</small></h2><div class="grid"><a class="card" href="carro/8134725.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Fiat Palio Attractive 1.4">
+<img src="img/c42.jpg" alt="Fiat Palio Attractive 1.4 2012/2013" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Fiat</p><h3>Palio Attractive 1.4</h3><p class="meta">2012/2013 <i>|</i> 161.000 km</p><p class="meta">Preto <i>|</i> Flex <i>|</i> OSH0J19</p></div>
+<div class="price"><b>R$&nbsp;39.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8450114.html" target="_blank" rel="noopener" aria-label="Ver as 14 fotos de Fiat Palio Attractive 1.4">
+<img src="img/c62.jpg" alt="Fiat Palio Attractive 1.4 2015/2016" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Fiat</p><h3>Palio Attractive 1.4</h3><p class="meta">2015/2016 <i>|</i> 153.000 km</p><p class="meta">Preto <i>|</i> Flex <i>|</i> PND2I30</p></div>
+<div class="price"><b>R$&nbsp;42.990</b><span>Ver todas as fotos (14)</span></div></a><a class="card" href="carro/8502414.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Fiat Mobi Like">
+<img src="img/c35.jpg" alt="Fiat Mobi Like 2021/2021" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Fiat</p><h3>Mobi Like</h3><p class="meta">2021/2021 <i>|</i> 84.000 km</p><p class="meta">Cinza <i>|</i> Flex <i>|</i> RMH3D17</p></div>
+<div class="price"><b>R$&nbsp;47.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8406685.html" target="_blank" rel="noopener" aria-label="Ver as 16 fotos de Fiat Mobi Like">
+<img src="img/c33.jpg" alt="Fiat Mobi Like 2021/2021" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Fiat</p><h3>Mobi Like</h3><p class="meta">2021/2021 <i>|</i> 82.000 km</p><p class="meta">Prata <i>|</i> Flex <i>|</i> RMJ2D55</p></div>
+<div class="price"><b>R$&nbsp;49.990</b><span>Ver todas as fotos (16)</span></div></a><a class="card" href="carro/7551548.html" target="_blank" rel="noopener" aria-label="Ver as 16 fotos de Fiat Uno Attractive 1.0">
+<img src="img/c56.jpg" alt="Fiat Uno Attractive 1.0 2020/2021" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Fiat</p><h3>Uno Attractive 1.0</h3><p class="meta">2020/2021 <i>|</i> 84.000 km</p><p class="meta">Prata <i>|</i> Flex <i>|</i> RMD6H80</p></div>
+<div class="price"><b>R$&nbsp;49.990</b><span>Ver todas as fotos (16)</span></div></a><a class="card" href="carro/8430592.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Fiat Mobi Like">
+<img src="img/c32.jpg" alt="Fiat Mobi Like 2022/2023" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Fiat</p><h3>Mobi Like</h3><p class="meta">2022/2023 <i>|</i> 69.000 km</p><p class="meta">Prata <i>|</i> Flex <i>|</i> RUH4F67</p></div>
+<div class="price"><b>R$&nbsp;56.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8407538.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Fiat Argo 1.0">
+<img src="img/c02.jpg" alt="Fiat Argo 1.0 2021/2022" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Fiat</p><h3>Argo 1.0</h3><p class="meta">2021/2022 <i>|</i> 106.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> RNN0D70</p></div>
+<div class="price"><b>R$&nbsp;59.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8547990.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Fiat Argo Drive 1.0">
+<img src="img/c03.jpg" alt="Fiat Argo Drive 1.0 2024/2024" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Fiat</p><h3>Argo Drive 1.0</h3><p class="meta">2024/2024 <i>|</i> 78.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> SYN0G25</p></div>
+<div class="price"><b>R$&nbsp;63.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8471407.html" target="_blank" rel="noopener" aria-label="Ver as 14 fotos de Fiat Strada Enduran CS13">
+<img src="img/c53.jpg" alt="Fiat Strada Enduran CS13 2024/2025" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Fiat</p><h3>Strada Enduran CS13</h3><p class="meta">2024/2025 <i>|</i> 59.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> TDL1C47</p></div>
+<div class="price"><b>R$&nbsp;84.990</b><span>Ver todas as fotos (14)</span></div></a><a class="card" href="carro/8224025.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Fiat Pulse Impetus TF200">
+<img src="img/c47.jpg" alt="Fiat Pulse Impetus TF200 2022/2022" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Fiat</p><h3>Pulse Impetus TF200</h3><p class="meta">2022/2022 <i>|</i> 78.000 km</p><p class="meta">Azul <i>|</i> Flex <i>|</i> RZP6H78</p></div>
+<div class="price"><b>R$&nbsp;94.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8224813.html" target="_blank" rel="noopener" aria-label="Ver as 16 fotos de Fiat Toro Volcano AT9 D4">
+<img src="img/c54.jpg" alt="Fiat Toro Volcano AT9 D4 2019/2020" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Fiat</p><h3>Toro Volcano AT9 D4</h3><p class="meta">2019/2020 <i>|</i> 110.000 km</p><p class="meta">Azul <i>|</i> Diesel <i>|</i> POX6G15</p></div>
+<div class="price"><b>R$&nbsp;95.990</b><span>Ver todas as fotos (16)</span></div></a></div></section><section id="marca-ford"><h2>Ford<small>3 veículos, do menor para o maior valor</small></h2><div class="grid"><a class="card" href="carro/8224814.html" target="_blank" rel="noopener" aria-label="Ver as 14 fotos de Ford Ka SE 1.0 HA B">
+<img src="img/c31.jpg" alt="Ford Ka SE 1.0 HA B 2017/2018" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Ford</p><h3>Ka SE 1.0 HA B</h3><p class="meta">2017/2018 <i>|</i> 141.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> PMW4083</p></div>
+<div class="price"><b>R$&nbsp;36.990</b><span>Ver todas as fotos (14)</span></div></a><a class="card" href="carro/8602282.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Ford Ka SE 1.0 HA">
+<img src="img/c30.jpg" alt="Ford Ka SE 1.0 HA 2014/2015" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Ford</p><h3>Ka SE 1.0 HA</h3><p class="meta">2014/2015 <i>|</i> 89.000 km</p><p class="meta">Vermelho <i>|</i> Flex <i>|</i> PMC2698</p></div>
+<div class="price"><b>R$&nbsp;37.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/7942708.html" target="_blank" rel="noopener" aria-label="Ver as 15 fotos de Ford Ecosport SE 1.5">
+<img src="img/c18.jpg" alt="Ford Ecosport SE 1.5 2017/2018" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Ford</p><h3>Ecosport SE 1.5</h3><p class="meta">2017/2018 <i>|</i> 76.000 km</p><p class="meta">Prata <i>|</i> Flex <i>|</i> POI9219</p></div>
+<div class="price"><b>R$&nbsp;65.990</b><span>Ver todas as fotos (15)</span></div></a></div></section><section id="marca-honda"><h2>Honda<small>4 veículos, do menor para o maior valor</small></h2><div class="grid"><a class="card" href="carro/8611195.html" target="_blank" rel="noopener" aria-label="Ver as 5 fotos de Honda XR 200R">
+<img src="img/c60.jpg" alt="Honda XR 200R 1997/1997" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Honda</p><h3>XR 200R</h3><p class="meta">1997/1997 <i>|</i> 156.000 km</p><p class="meta">Vermelho <i>|</i> Gasolina <i>|</i> HWA2850</p></div>
+<div class="price"><b>R$&nbsp;8.990</b><span>Ver todas as fotos (5)</span></div></a><a class="card" href="carro/8575770.html" target="_blank" rel="noopener" aria-label="Ver as 7 fotos de Honda NX-4 Falcon">
+<img src="img/c59.jpg" alt="Honda NX-4 Falcon 2004/2004" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Honda</p><h3>NX-4 Falcon</h3><p class="meta">2004/2004 <i>|</i> 739.000 km</p><p class="meta">Preto <i>|</i> Gasolina <i>|</i> JXU9499</p></div>
+<div class="price"><b>R$&nbsp;13.990</b><span>Ver todas as fotos (7)</span></div></a><a class="card" href="carro/7945155.html" target="_blank" rel="noopener" aria-label="Ver as 15 fotos de Honda Fit Twist">
+<img src="img/c20.jpg" alt="Honda Fit Twist 2013/2014" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Honda</p><h3>Fit Twist</h3><p class="meta">2013/2014 <i>|</i> 118.000 km</p><p class="meta">Preto <i>|</i> Flex <i>|</i> ORS7A77</p></div>
+<div class="price"><b>R$&nbsp;52.990</b><span>Ver todas as fotos (15)</span></div></a><a class="card" href="carro/8217175.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Honda WR-V EX CVT">
+<img src="img/c58.jpg" alt="Honda WR-V EX CVT 2017/2018" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Honda</p><h3>WR-V EX CVT</h3><p class="meta">2017/2018 <i>|</i> 68.841 km</p><p class="meta">Cinza <i>|</i> Flex <i>|</i> PGV9C53</p></div>
+<div class="price"><b>R$&nbsp;73.990</b><span>Ver todas as fotos (17)</span></div></a></div></section><section id="marca-hyundai"><h2>Hyundai<small>10 veículos, do menor para o maior valor</small></h2><div class="grid"><a class="card" href="carro/7811501.html" target="_blank" rel="noopener" aria-label="Ver as 11 fotos de Hyundai HB20 1.0 Confort">
+<img src="img/c23.jpg" alt="Hyundai HB20 1.0 Confort 2016/2017" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Hyundai</p><h3>HB20 1.0 Confort</h3><p class="meta">2016/2017 <i>|</i> 95.000 km</p><p class="meta">Preto <i>|</i> Flex <i>|</i> PYW7G04</p></div>
+<div class="price"><b>R$&nbsp;49.990</b><span>Ver todas as fotos (11)</span></div></a><a class="card" href="carro/8222017.html" target="_blank" rel="noopener" aria-label="Ver as 16 fotos de Hyundai HB20 1.0 Sense">
+<img src="img/c25.jpg" alt="Hyundai HB20 1.0 Sense 2021/2021" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Hyundai</p><h3>HB20 1.0 Sense</h3><p class="meta">2021/2021 <i>|</i> 71.000 km</p><p class="meta">Prata <i>|</i> Flex <i>|</i> QRY3H57</p></div>
+<div class="price"><b>R$&nbsp;59.990</b><span>Ver todas as fotos (16)</span></div></a><a class="card" href="carro/8075716.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Hyundai HB20 1.0 TGDI AT Platinum">
+<img src="img/c26.jpg" alt="Hyundai HB20 1.0 TGDI AT Platinum 2021/2022" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Hyundai</p><h3>HB20 1.0 TGDI AT Platinum</h3><p class="meta">2021/2022 <i>|</i> 68.000 km</p><p class="meta">Preto <i>|</i> Flex <i>|</i> RTG5B77</p></div>
+<div class="price"><b>R$&nbsp;59.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/7052392.html" target="_blank" rel="noopener" aria-label="Ver as 16 fotos de Hyundai Tucson GLSB">
+<img src="img/c55.jpg" alt="Hyundai Tucson GLSB 2015/2016" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Hyundai</p><h3>Tucson GLSB</h3><p class="meta">2015/2016 <i>|</i> 77.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> PNL5H78</p></div>
+<div class="price"><b>R$&nbsp;59.990</b><span>Ver todas as fotos (16)</span></div></a><a class="card" href="carro/8552728.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Hyundai HB20S 1.0 Vision">
+<img src="img/c71.jpg" alt="Hyundai HB20S 1.0 Vision 2021/2021" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Hyundai</p><h3>HB20S 1.0 Vision</h3><p class="meta">2021/2021 <i>|</i> 87.000 km</p><p class="meta">Prata <i>|</i> Flex <i>|</i> RIC9C82</p></div>
+<div class="price"><b>R$&nbsp;62.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8651706.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Hyundai HB20S Evolution 1.0 Flex">
+<img src="img/c70.jpg" alt="Hyundai HB20S Evolution 1.0 Flex 2021/2022" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Hyundai</p><h3>HB20S Evolution 1.0 Flex</h3><p class="meta">2021/2022 <i>|</i> 93.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> RTM3J67</p></div>
+<div class="price"><b>R$&nbsp;63.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8625572.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Hyundai HB20 1.0 Confort Plus">
+<img src="img/c66.jpg" alt="Hyundai HB20 1.0 Confort Plus 2024/2025" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Hyundai</p><h3>HB20 1.0 Confort Plus</h3><p class="meta">2024/2025 <i>|</i> 44.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> TCH7B52</p></div>
+<div class="price"><b>R$&nbsp;68.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8326411.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Hyundai HB20 1.0 MT5 Limited">
+<img src="img/c24.jpg" alt="Hyundai HB20 1.0 MT5 Limited 2023/2024" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Hyundai</p><h3>HB20 1.0 MT5 Limited</h3><p class="meta">2023/2024 <i>|</i> 62.000 km</p><p class="meta">Cinza <i>|</i> Flex <i>|</i> SIV9C08</p></div>
+<div class="price"><b>R$&nbsp;79.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8222002.html" target="_blank" rel="noopener" aria-label="Ver as 16 fotos de Hyundai Creta 16A Attitude">
+<img src="img/c14.jpg" alt="Hyundai Creta 16A Attitude 2021/2021" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Hyundai</p><h3>Creta 16A Attitude</h3><p class="meta">2021/2021 <i>|</i> 129.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> RNI8F39</p></div>
+<div class="price"><b>R$&nbsp;89.990</b><span>Ver todas as fotos (16)</span></div></a><a class="card" href="carro/8539300.html" target="_blank" rel="noopener" aria-label="Ver as 15 fotos de Hyundai Creta 1.0 AT Limited">
+<img src="img/c13.jpg" alt="Hyundai Creta 1.0 AT Limited 2025/2026" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Hyundai</p><h3>Creta 1.0 AT Limited</h3><p class="meta">2025/2026 <i>|</i> 7.000 km</p><p class="meta">Azul <i>|</i> Flex <i>|</i> THY6H95</p></div>
+<div class="price"><b>R$&nbsp;142.990</b><span>Ver todas as fotos (15)</span></div></a></div></section><section id="marca-jeep"><h2>Jeep<small>4 veículos, do menor para o maior valor</small></h2><div class="grid"><a class="card" href="carro/8594899.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Jeep Renegade 1.8 AT">
+<img src="img/c68.jpg" alt="Jeep Renegade 1.8 AT 2020/2020" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Jeep</p><h3>Renegade 1.8 AT</h3><p class="meta">2020/2020 <i>|</i> 92.000 km</p><p class="meta">Preto <i>|</i> Flex <i>|</i> GGC8I24</p></div>
+<div class="price"><b>R$&nbsp;64.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8530600.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Jeep Compass Longitude F">
+<img src="img/c09.jpg" alt="Jeep Compass Longitude F 2019/2020" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Jeep</p><h3>Compass Longitude F</h3><p class="meta">2019/2020 <i>|</i> 94.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> POC9E83</p></div>
+<div class="price"><b>R$&nbsp;80.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/7780035.html" target="_blank" rel="noopener" aria-label="Ver as 14 fotos de Jeep Compass Longitude D">
+<img src="img/c08.jpg" alt="Jeep Compass Longitude D 2017/2018" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Jeep</p><h3>Compass Longitude D</h3><p class="meta">2017/2018 <i>|</i> 99.267 km</p><p class="meta">Branco <i>|</i> Diesel <i>|</i> PNF1I31</p></div>
+<div class="price"><b>R$&nbsp;97.990</b><span>Ver todas as fotos (14)</span></div></a><a class="card" href="carro/8558731.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Jeep Compass Long TD">
+<img src="img/c61.jpg" alt="Jeep Compass Long TD 2021/2022" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Jeep</p><h3>Compass Long TD</h3><p class="meta">2021/2022 <i>|</i> 79.000 km</p><p class="meta">Azul <i>|</i> Diesel <i>|</i> RTJ1C77</p></div>
+<div class="price"><b>R$&nbsp;129.990</b><span>Ver todas as fotos (17)</span></div></a></div></section><section id="marca-peugeot"><h2>Peugeot<small>1 veículo, do menor para o maior valor</small></h2><div class="grid"><a class="card" href="carro/7467348.html" target="_blank" rel="noopener" aria-label="Ver as 13 fotos de Peugeot 2008 Allure PK">
+<img src="img/c00.jpg" alt="Peugeot 2008 Allure PK 2021/2022" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Peugeot</p><h3>2008 Allure PK</h3><p class="meta">2021/2022 <i>|</i> 67.000 km</p><p class="meta">Prata <i>|</i> Flex <i>|</i> RNM5H93</p></div>
+<div class="price"><b>R$&nbsp;57.990</b><span>Ver todas as fotos (13)</span></div></a></div></section><section id="marca-toyota"><h2>Toyota<small>7 veículos, do menor para o maior valor</small></h2><div class="grid"><a class="card" href="carro/8603755.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Toyota Corolla XEi 1.8 Flex">
+<img src="img/c64.jpg" alt="Toyota Corolla XEi 1.8 Flex 2009/2010" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Toyota</p><h3>Corolla XEi 1.8 Flex</h3><p class="meta">2009/2010 <i>|</i> 240.000 km</p><p class="meta">Preto <i>|</i> Flex <i>|</i> NQQ5258</p></div>
+<div class="price"><b>R$&nbsp;49.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8732023.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Toyota Corolla GLI Upper">
+<img src="img/c69.jpg" alt="Toyota Corolla GLI Upper 2017/2018" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Toyota</p><h3>Corolla GLI Upper</h3><p class="meta">2017/2018 <i>|</i> 91.000 km</p><p class="meta">Preto <i>|</i> Flex <i>|</i> POL5G06</p></div>
+<div class="price"><b>R$&nbsp;85.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8221962.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Toyota Corolla GLI Upper">
+<img src="img/c11.jpg" alt="Toyota Corolla GLI Upper 2018/2019" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Toyota</p><h3>Corolla GLI Upper</h3><p class="meta">2018/2019 <i>|</i> 144.000 km</p><p class="meta">Preto <i>|</i> Flex <i>|</i> GKI4B87</p></div>
+<div class="price"><b>R$&nbsp;92.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8632214.html" target="_blank" rel="noopener" aria-label="Ver as 16 fotos de Toyota Hilux CDSRVA4FD">
+<img src="img/c67.jpg" alt="Toyota Hilux CDSRVA4FD 2016/2017" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Toyota</p><h3>Hilux CDSRVA4FD</h3><p class="meta">2016/2017 <i>|</i> 146.000 km</p><p class="meta">Preto <i>|</i> Diesel <i>|</i> POM6D00</p></div>
+<div class="price"><b>R$&nbsp;169.990</b><span>Ver todas as fotos (16)</span></div></a><a class="card" href="carro/8604632.html" target="_blank" rel="noopener" aria-label="Ver as 18 fotos de Toyota Hilux SW4 SRX">
+<img src="img/c65.jpg" alt="Toyota Hilux SW4 SRX 2021/2021" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Toyota</p><h3>Hilux SW4 SRX</h3><p class="meta">2021/2021 <i>|</i> 29.000 km</p><p class="meta">Branco <i>|</i> Diesel <i>|</i> QMP9A49</p></div>
+<div class="price"><b>R$&nbsp;244.990</b><span>Ver todas as fotos (18)</span></div></a><a class="card" href="carro/8291042.html" target="_blank" rel="noopener" aria-label="Ver as 17 fotos de Toyota Hilux CDSRXA4RD">
+<img src="img/c29.jpg" alt="Toyota Hilux CDSRXA4RD 2024/2024" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Toyota</p><h3>Hilux CDSRXA4RD</h3><p class="meta">2024/2024 <i>|</i> 46.000 km</p><p class="meta">Branco <i>|</i> Diesel <i>|</i> SBP5J52</p></div>
+<div class="price"><b>R$&nbsp;254.990</b><span>Ver todas as fotos (17)</span></div></a><a class="card" href="carro/8302035.html" target="_blank" rel="noopener" aria-label="Ver as 15 fotos de Toyota Hilux CDSRXA4FD">
+<img src="img/c28.jpg" alt="Toyota Hilux CDSRXA4FD 2024/2024" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Toyota</p><h3>Hilux CDSRXA4FD</h3><p class="meta">2024/2024 <i>|</i> 42.000 km</p><p class="meta">Prata <i>|</i> Diesel <i>|</i> SAU8F61</p></div>
+<div class="price"><b>R$&nbsp;264.990</b><span>Ver todas as fotos (15)</span></div></a></div></section><section id="marca-volkswagen"><h2>Volkswagen<small>4 veículos, do menor para o maior valor</small></h2><div class="grid"><a class="card" href="carro/7954660.html" target="_blank" rel="noopener" aria-label="Ver as 14 fotos de Volkswagen Fox 1.0 GII">
+<img src="img/c21.jpg" alt="Volkswagen Fox 1.0 GII 2012/2013" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Volkswagen</p><h3>Fox 1.0 GII</h3><p class="meta">2012/2013 <i>|</i> 169.000 km</p><p class="meta">Prata <i>|</i> Flex <i>|</i> ORY5251</p></div>
+<div class="price"><b>R$&nbsp;38.990</b><span>Ver todas as fotos (14)</span></div></a><a class="card" href="carro/7616398.html" target="_blank" rel="noopener" aria-label="Ver as 16 fotos de Volkswagen Up Connect TSI MD">
+<img src="img/c57.jpg" alt="Volkswagen Up Connect TSI MD 2019/2020" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Volkswagen</p><h3>Up Connect TSI MD</h3><p class="meta">2019/2020 <i>|</i> 92.000 km</p><p class="meta">Vermelho <i>|</i> Flex <i>|</i> POY6I44</p></div>
+<div class="price"><b>R$&nbsp;59.990</b><span>Ver todas as fotos (16)</span></div></a><a class="card" href="carro/8101803.html" target="_blank" rel="noopener" aria-label="Ver as 16 fotos de Volkswagen Polo MCA">
+<img src="img/c45.jpg" alt="Volkswagen Polo MCA 2019/2020" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Volkswagen</p><h3>Polo MCA</h3><p class="meta">2019/2020 <i>|</i> 98.000 km</p><p class="meta">Branco <i>|</i> Flex <i>|</i> POD1J44</p></div>
+<div class="price"><b>R$&nbsp;62.990</b><span>Ver todas as fotos (16)</span></div></a><a class="card" href="carro/8237970.html" target="_blank" rel="noopener" aria-label="Ver as 16 fotos de Volkswagen Amarok V6 High AD4">
+<img src="img/c01.jpg" alt="Volkswagen Amarok V6 High AD4 2021/2022" loading="lazy" width="450" height="603">
+<div class="info"><p class="br">Volkswagen</p><h3>Amarok V6 High AD4</h3><p class="meta">2021/2022 <i>|</i> 128.000 km</p><p class="meta">Branco <i>|</i> Diesel <i>|</i> SBN9F20</p></div>
+<div class="price"><b>R$&nbsp;154.990</b><span>Ver todas as fotos (16)</span></div></a></div></section></main>
+<footer><p>Fale com a M3 Veículos, Fortaleza/CE</p><a class="cta" href="https://wa.me/5585999965284">WhatsApp (85) 99996-5284</a></footer>
+</body></html>
+</body></html>
